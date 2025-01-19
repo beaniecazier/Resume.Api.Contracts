@@ -7,16 +7,14 @@ public static class ProjectModelEndpoints
 
     public const string Tag = "projects";
 
-    public static string EndpointPrefix => $"{APIVersion}/{BaseRoute}";
+    public const string EndpointPrefix = $"{APIVersion}/{BaseRoute}";
 
-    public static string PostEndpoint = EndpointPrefix;
+    public const string Post = EndpointPrefix;
 
-    public static string SingleGetEndpoint = $"{EndpointPrefix}/{{id}}";
-    public static string MultipleGetEndpoint = $"{EndpointPrefix}";
+    public const string GetById = $"{EndpointPrefix}/{{id}}";
+    public const string GetAll = EndpointPrefix;
 
-    public static string SinglePutEndpoint = $"{EndpointPrefix}/{{id}}";
-    public static string MultiplePutEndpoint = $"{EndpointPrefix}";
+    public const string Put = $"{EndpointPrefix}/{{id}}";
 
-    public static string SingleDeleteEndpoint = $"{EndpointPrefix}/{{id}}";
-    public static string MultipleDeleteEndpoint = $"{EndpointPrefix}";
+    public const string Delete = $"{EndpointPrefix}/{{id}}";
 }
