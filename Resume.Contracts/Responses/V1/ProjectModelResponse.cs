@@ -25,4 +25,6 @@ public class ProjectModelResponse : BaseModelResponse
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<TechTagModel> TechTags { get; init; }
 
+
+	public override string ToString() => this.Name;
 }

@@ -49,4 +49,5 @@ public class AddressModelResponse : BaseModelResponse
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required string SuffixType { get; init; }
 
+	public override string ToString() => this.Name;
 }

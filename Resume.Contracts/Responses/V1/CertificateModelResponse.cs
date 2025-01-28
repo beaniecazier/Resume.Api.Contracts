@@ -25,4 +25,6 @@ public class CertificateModelResponse : BaseModelResponse
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required DateTime ExpirationDate { get; init; }
 
+
+	public override string ToString() => this.Name;
 }
