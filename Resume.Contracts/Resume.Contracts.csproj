@@ -8,7 +8,7 @@
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <PackageOutputPath>D:\source\Nuget</PackageOutputPath>
     <VersionPrefix>1.0.0</VersionPrefix>
-    <VersionSuffix>alpha-1.1.1</VersionSuffix>
+    <VersionSuffix>alpha-1.1.2</VersionSuffix>
     <PackageId>Gay.TCazier.pkg.$(AssemblyName)</PackageId>
     <Title>Resume API Contracts</Title>
     <PackageProjectUrl>tcazier.gay</PackageProjectUrl>
