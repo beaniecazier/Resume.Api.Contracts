@@ -13,4 +13,6 @@ public class EducationInstitutionModelResponse : BaseModelResponse
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required AddressModel Address { get; init; }
 
+
+	public override string ToString() => this.Name;
 }

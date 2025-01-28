@@ -25,4 +25,6 @@ public class PersonModelResponse : BaseModelResponse
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<PhoneNumberModel> PhoneNumbers { get; init; }
 
+
+	public override string ToString() => this.Name;
 }

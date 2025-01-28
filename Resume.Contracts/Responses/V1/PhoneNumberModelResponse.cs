@@ -19,4 +19,6 @@ public class PhoneNumberModelResponse : BaseModelResponse
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required int LineNumber { get; init; }
 
+
+	public override string ToString() => this.Name;
 }

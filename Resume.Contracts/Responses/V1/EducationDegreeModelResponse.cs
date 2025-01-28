@@ -19,4 +19,6 @@ public class EducationDegreeModelResponse : BaseModelResponse
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required EducationInstitutionModel Institution { get; init; }
 
+
+	public override string ToString() => this.Name;
 }
