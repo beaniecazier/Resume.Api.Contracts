@@ -1,4 +1,5 @@
 using Swashbuckle.AspNetCore.Annotations;
+using BeaniesUtilities.Models;
 
 namespace Gay.TCazier.Resume.Contracts.Requests.V1.GetAll;
 

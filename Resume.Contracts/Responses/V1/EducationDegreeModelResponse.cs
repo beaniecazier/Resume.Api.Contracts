@@ -1,7 +1,5 @@
 using BeaniesUtilities.APIUtilities.Models.Responses;
 using Swashbuckle.AspNetCore.Annotations;
-using BeaniesUtilities.Models.Resume;
-using BeaniesUtilities.Models.Enum;
 
 namespace Gay.TCazier.Resume.Contracts.Responses.V1;
 
