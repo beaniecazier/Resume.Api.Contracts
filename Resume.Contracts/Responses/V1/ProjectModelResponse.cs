@@ -21,7 +21,7 @@ public class ProjectModelResponse : BaseModelResponse
 	public required DateTime? CompletionDate { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<TechTagModel> TechTags { get; init; }
+	public required List<TechTagModelResponse> TechTags { get; init; }
 
 
 	public override string ToString() => this.Name;

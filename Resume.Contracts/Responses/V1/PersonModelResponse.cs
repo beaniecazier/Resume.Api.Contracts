@@ -13,16 +13,14 @@ public class PersonModelResponse : BaseModelResponse
 	public required List<string> Pronouns { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required List<AddressModelResponse> Addresses { get; init; }
 	public required List<string> Emails { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<string> Socials { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<AddressModel> Addresses { get; init; }
-
-	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<PhoneNumberModel> PhoneNumbers { get; init; }
+	public required List<PhoneNumberModelResponse> PhoneNumbers { get; init; }
 
 
 	public override string ToString() => this.Name;
