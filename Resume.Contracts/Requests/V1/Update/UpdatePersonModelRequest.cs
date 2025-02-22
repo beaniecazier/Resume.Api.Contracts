@@ -6,25 +6,18 @@ using Gay.TCazier.DatabaseParser.Services.JSON;
 
 namespace Gay.TCazier.Resume.Contracts.Requests.V1.Update;
 
-public class UpdatePersonModelRequest : UpdateBaseModelRequest
+public class UpdatePersonModelRequest : UpdateContactModelRequest
 {
-    [SwaggerSchema(Description = "hi", Format = "7")]
-    public required string? PreferedName { get; init; }
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string? PreferedName { get; init; }
 
-    [SwaggerSchema(Description = "hi", Format = "7")]
+	[SwaggerSchema(Description = "hi", Format = "7")]
 	[JsonConverter(typeof(FlexibleEnumListConverter<ePronoun>))]
-    public required List<ePronoun> Pronouns { get; init; }
+	public required List<ePronoun> Pronouns { get; init; }
 
-    [SwaggerSchema(Description = "hi", Format = "7")]
-    public required List<string> Emails { get; init; }
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required int[] Addresses { get; init; }
 
-    [SwaggerSchema(Description = "hi", Format = "7")]
-    public required List<string> Socials { get; init; }
-
-    [SwaggerSchema(Description = "hi", Format = "7")]
-    public required int[] Addresses { get; init; }
-
-    [SwaggerSchema(Description = "hi", Format = "7")]
-    public required int[] PhoneNumbers { get; init; }
-
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string? Website { get; init; }
 }

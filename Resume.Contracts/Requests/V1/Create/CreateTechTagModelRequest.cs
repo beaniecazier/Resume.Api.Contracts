@@ -8,12 +8,14 @@ namespace Gay.TCazier.Resume.Contracts.Requests.V1.Create;
 
 public class CreateTechTagModelRequest : CreateBaseModelRequest
 {
-    [SwaggerSchema(Description = "hi", Format = "7")]
+	[SwaggerSchema(Description = "hi", Format = "7")]
 	[JsonConverter(typeof(FlexibleEnumListConverter<eSkillCategory>))]
 	public required List<eSkillCategory> Category { get; init; }
-    public required string URL { get; init; }
 
-    [SwaggerSchema(Description = "hi", Format = "7")]
-    public required string Description { get; init; }
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string URL { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string Description { get; init; }
 
 }
