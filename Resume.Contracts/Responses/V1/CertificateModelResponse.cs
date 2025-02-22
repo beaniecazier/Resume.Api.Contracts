@@ -15,7 +15,7 @@ public class CertificateModelResponse : BaseModelResponse
 	public required string PdfFileName { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required EducationInstitutionModel Issuer { get; init; }
+	public required OrganizationModelResponse Issuer { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required string CertificateID { get; init; }

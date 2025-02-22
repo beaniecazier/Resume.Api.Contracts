@@ -12,7 +12,7 @@ public class WorkExperienceModelResponse : BaseModelResponse
 	public required DateTime EndDate { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required string Company { get; init; }
+	public required OrganizationModelResponse Company { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required string Description { get; init; }
@@ -21,7 +21,8 @@ public class WorkExperienceModelResponse : BaseModelResponse
 	public required List<string> Responsibilities { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<TechTagModel> TechUsed { get; init; }
+	public required List<TechTagModelResponse> TechUsed { get; init; }
+
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required string EmploymentType { get; init; }
 

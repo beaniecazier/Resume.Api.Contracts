@@ -9,22 +9,25 @@ public class ResumeModelResponse : BaseModelResponse
 	public required string HeroStatement { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<EducationDegreeModel> Degrees { get; init; }
+	public required List<EducationDegreeModelResponse> Degrees { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<CertificateModel> Certificates { get; init; }
+	public required List<CertificateModelResponse> Certificates { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<WorkExperienceModel> WorkExperience { get; init; }
+	public required List<WorkExperienceModelResponse> WorkExperience { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<ProjectModel> Projects { get; init; }
+	public required List<ProjectModelResponse> Projects { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required string PreferedName { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<ePronoun> Pronouns { get; init; }
+	public required List<string> Pronouns { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required List<AddressModelResponse> Addresses { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<string> Emails { get; init; }
@@ -33,10 +36,7 @@ public class ResumeModelResponse : BaseModelResponse
 	public required List<string> Socials { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<AddressModel> Addresses { get; init; }
-
-	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<PhoneNumberModel> PhoneNumbers { get; init; }
+	public required List<PhoneNumberModelResponse> PhoneNumbers { get; init; }
 
 
 	public override string ToString() => this.Name;

@@ -6,7 +6,7 @@ namespace Gay.TCazier.Resume.Contracts.Responses.V1;
 public class PhoneNumberModelResponse : BaseModelResponse
 {
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required int CountryCode { get; init; }
+	public required CountryCodeModelResponse CountryCode { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required int AreaCode { get; init; }

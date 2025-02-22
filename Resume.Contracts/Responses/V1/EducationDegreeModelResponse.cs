@@ -15,7 +15,7 @@ public class EducationDegreeModelResponse : BaseModelResponse
 	public required DateTime? EndDate { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required EducationInstitutionModel Institution { get; init; }
+	public required OrganizationModelResponse Institution { get; init; }
 
 
 	public override string ToString() => this.Name;
