@@ -14,6 +14,11 @@ public class PersonModelResponse : BaseModelResponse
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<AddressModelResponse> Addresses { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string Website { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<string> Emails { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
