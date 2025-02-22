@@ -1,7 +1,8 @@
+using System.Text.Json.Serialization;
 using BeaniesUtilities.APIUtilities.Models.Requests;
 using Swashbuckle.AspNetCore.Annotations;
-using BeaniesUtilities.Models.Resume;
 using BeaniesUtilities.Models.Enum;
+using Gay.TCazier.DatabaseParser.Services.JSON;
 
 namespace Gay.TCazier.Resume.Contracts.Requests.V1.Create;
 
