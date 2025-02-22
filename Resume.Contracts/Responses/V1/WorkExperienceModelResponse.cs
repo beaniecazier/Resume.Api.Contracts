@@ -22,6 +22,8 @@ public class WorkExperienceModelResponse : BaseModelResponse
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<TechTagModel> TechUsed { get; init; }
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string EmploymentType { get; init; }
 
 
 	public override string ToString() => this.Name;

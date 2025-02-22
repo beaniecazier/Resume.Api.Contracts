@@ -15,7 +15,7 @@ public class PhoneNumberModelResponse : BaseModelResponse
 	public required int TelephonePrefix { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required int LineNumber { get; init; }
+	public required string PhoneType { get; init; }
 
 
 	public override string ToString() => this.Name;
