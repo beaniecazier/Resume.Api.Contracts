@@ -10,7 +10,7 @@ public class PersonModelResponse : BaseModelResponse
 	public required string PreferedName { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required List<ePronoun> Pronouns { get; init; }
+	public required List<string> Pronouns { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required List<string> Emails { get; init; }
