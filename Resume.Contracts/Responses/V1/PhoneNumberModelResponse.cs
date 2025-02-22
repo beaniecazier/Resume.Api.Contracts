@@ -9,10 +9,13 @@ public class PhoneNumberModelResponse : BaseModelResponse
 	public required CountryCodeModelResponse CountryCode { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required int AreaCode { get; init; }
+	public required string AreaCode { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
-	public required int TelephonePrefix { get; init; }
+	public required string TelephonePrefix { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string LineNumber { get; init; }
 
 	[SwaggerSchema(Description = "hi", Format = "7")]
 	public required string PhoneType { get; init; }
