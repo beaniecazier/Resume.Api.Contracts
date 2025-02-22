@@ -17,6 +17,7 @@ public class CreatePhoneNumberModelRequest : CreateBaseModelRequest
     public required int TelephonePrefix { get; init; }
 
     [SwaggerSchema(Description = "hi", Format = "7")]
-    public required int LineNumber { get; init; }
+	[JsonConverter(typeof(FlexibleEnumConverter<ePhoneType>))]
+	public required ePhoneType PhoneType { get; init; }
 
 }

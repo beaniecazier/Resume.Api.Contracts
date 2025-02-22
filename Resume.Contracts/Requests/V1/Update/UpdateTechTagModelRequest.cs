@@ -8,6 +8,8 @@ namespace Gay.TCazier.Resume.Contracts.Requests.V1.Update;
 public class UpdateTechTagModelRequest : UpdateBaseModelRequest
 {
     [SwaggerSchema(Description = "hi", Format = "7")]
+	[JsonConverter(typeof(FlexibleEnumListConverter<eSkillCategory>))]
+	public required List<eSkillCategory> Category { get; init; }
     public required string? URL { get; init; }
 
     [SwaggerSchema(Description = "hi", Format = "7")]

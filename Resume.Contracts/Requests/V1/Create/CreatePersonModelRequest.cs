@@ -11,6 +11,7 @@ public class CreatePersonModelRequest : CreateBaseModelRequest
     public required string PreferedName { get; init; }
 
     [SwaggerSchema(Description = "hi", Format = "7")]
+	[JsonConverter(typeof(FlexibleEnumListConverter<ePronoun>))]
     public required List<ePronoun> Pronouns { get; init; }
 
     [SwaggerSchema(Description = "hi", Format = "7")]

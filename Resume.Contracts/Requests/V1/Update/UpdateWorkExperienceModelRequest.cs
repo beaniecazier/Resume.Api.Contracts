@@ -25,4 +25,8 @@ public class UpdateWorkExperienceModelRequest : UpdateBaseModelRequest
     [SwaggerSchema(Description = "hi", Format = "7")]
     public required int[] TechUsed { get; init; }
 
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	[JsonConverter(typeof(JsonStringEnumConverter))]
+	public required eEmploymentType? EmploymentType { get; init; }
+
 }
