@@ -17,6 +17,7 @@ public class UpdatePhoneNumberModelRequest : UpdateBaseModelRequest
     public required int? TelephonePrefix { get; init; }
 
     [SwaggerSchema(Description = "hi", Format = "7")]
-    public required int? LineNumber { get; init; }
+	[JsonConverter(typeof(JsonStringEnumConverter))]
+	public required ePhoneType? PhoneType { get; init; }
 
 }
