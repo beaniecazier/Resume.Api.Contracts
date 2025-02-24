@@ -7,7 +7,7 @@
     <RootNamespace>Gay.TCazier.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <VersionPrefix>1.0.0</VersionPrefix>
-    <VersionSuffix>alpha-1.2.0</VersionSuffix>
+    <VersionSuffix>alpha-1.2.1</VersionSuffix>
     <PackageId>Gay.TCazier.pkg.$(AssemblyName)</PackageId>
     <Title>Resume API Contracts</Title>
     <PackageProjectUrl>tcazier.gay</PackageProjectUrl>
@@ -16,7 +16,13 @@
     <FileVersion>$(VersionPrefix).0</FileVersion>
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
-    <PackageIcon>1738852015508output.png</PackageIcon>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageReleaseNotes>VERSION 1.0.0-alpha-1.2.1
+--------------------------------------------------------------------------------
+Update cicd pipeline
+Fix up folder structure
+Update icon
+Update gitignore to ignore ide specific files</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
@@ -29,7 +35,7 @@
       <PackagePath>\</PackagePath>
     </None>
     <PackageReference Include="Gay.TCazier.pkg.BeaniesUtilities.APIUtilities" Version="1.0.0-alpha-1.2.0" />
-    <None Update="1738852015508output.png">
+    <None Update="icon.png">
       <Pack>True</Pack>
       <PackagePath></PackagePath>
     </None>

@@ -1,4 +1,10 @@
-﻿# VERSION 1.0.0-alpha-1.2.0
+﻿# VERSION 1.0.0-alpha-1.2.1
+Update cicd pipeline
+Fix up folder structure
+Update icon
+Update gitignore to ignore ide specific files
+
+# VERSION 1.0.0-alpha-1.2.0
 Update Responses to include new model properties
 Update Responses to return included responses and not database models
 Update Responses to return strings over Enums
