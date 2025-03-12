@@ -3,11 +3,11 @@ namespace Gay.TCazier.Resume.Contracts.Endpoints.V1;
 public static class TechTagModelEndpoints
 {
     const string APIVersion = "v1";
-    const string BaseRoute = "techTags";
+    const string BaseRoute = "resume";
 
-    public const string Tag = "techTags";
+    public const string Tag = "techtags";
 
-    public const string EndpointPrefix = $"{APIVersion}/{BaseRoute}";
+    public const string EndpointPrefix = $"{BaseRoute}/{APIVersion}/{Tag}";
 
     public const string Post = EndpointPrefix;
 

@@ -3,11 +3,11 @@ namespace Gay.TCazier.Resume.Contracts.Endpoints.V1;
 public static class CertificateModelEndpoints
 {
     const string APIVersion = "v1";
-    const string BaseRoute = "certificates";
+    const string BaseRoute = "resume";
 
     public const string Tag = "certificates";
 
-    public const string EndpointPrefix = $"{APIVersion}/{BaseRoute}";
+    public const string EndpointPrefix = $"{BaseRoute}/{APIVersion}/{Tag}";
 
     public const string Post = EndpointPrefix;
 

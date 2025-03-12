@@ -3,11 +3,11 @@ namespace Gay.TCazier.Resume.Contracts.Endpoints.V1;
 public static class EducationDegreeModelEndpoints
 {
     const string APIVersion = "v1";
-    const string BaseRoute = "educationDegrees";
+    const string BaseRoute = "resume";
 
-    public const string Tag = "educationDegrees";
+    public const string Tag = "degrees";
 
-    public const string EndpointPrefix = $"{APIVersion}/{BaseRoute}";
+    public const string EndpointPrefix = $"{BaseRoute}/{APIVersion}/{Tag}";
 
     public const string Post = EndpointPrefix;
 

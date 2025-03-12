@@ -3,11 +3,11 @@ namespace Gay.TCazier.Resume.Contracts.Endpoints.V1;
 public static class CountryCodeModelEndpoints
 {
     const string APIVersion = "v1";
-    const string BaseRoute = "countryCodes";
+    const string BaseRoute = "resume";
 
-    public const string Tag = "countryCodes";
+    public const string Tag = "countrycodes";
 
-    public const string EndpointPrefix = $"{APIVersion}/{BaseRoute}";
+    public const string EndpointPrefix = $"{BaseRoute}/{APIVersion}/{Tag}";
 
     public const string Post = EndpointPrefix;
 
