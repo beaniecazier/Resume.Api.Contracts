@@ -3,12 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35327.3
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Resume.Contracts", "Resume.Contracts\Resume.Contracts.csproj", "{E47F808A-DFB4-43B7-A45B-CB1F9854A234}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Contracts", "Contracts\Contracts.csproj", "{E47F808A-DFB4-43B7-A45B-CB1F9854A234}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{ED38AC32-6B6E-4474-A3BB-8F9989ED39EF}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6828462F-93E6-4926-B03C-D3AA1066C680}"
 	ProjectSection(SolutionItems) = preProject
 		.gitignore = .gitignore
-		CHANGELOG = CHANGELOG
 		CONTRIBUTING.md = CONTRIBUTING.md
 		LICENSE.txt = LICENSE.txt
 		README.md = README.md

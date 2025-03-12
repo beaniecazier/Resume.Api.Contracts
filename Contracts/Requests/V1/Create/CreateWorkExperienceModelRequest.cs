@@ -1,0 +1,32 @@
+using System.Text.Json.Serialization;
+using BeaniesUtilities.APIUtilities.Models.Requests;
+using Swashbuckle.AspNetCore.Annotations;
+using BeaniesUtilities.Models.Enum;
+
+namespace Gay.TCazier.Resume.Contracts.Requests.V1.Create;
+
+public class CreateWorkExperienceModelRequest : CreateBaseModelRequest
+{
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required DateTime StartDate { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required DateTime EndDate { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required int Company { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required string Description { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required List<string> Responsibilities { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	public required int[] TechUsed { get; init; }
+
+	[SwaggerSchema(Description = "hi", Format = "7")]
+	[JsonConverter(typeof(JsonStringEnumConverter))]
+	public required eEmploymentType EmploymentType { get; init; }
+
+}
