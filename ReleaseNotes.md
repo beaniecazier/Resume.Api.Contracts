@@ -10,6 +10,10 @@ Skipped straight to release 1.0.0
 # VERSION 1.0.0-alpha.beta
 Skipped straight to release 1.0.0
 
+# VERSION 1.0.0-alpha-1.2.2
+Unify Rest API endpoint routing under one pattern
+Switch rest api routing to lower case
+
 # VERSION 1.0.0-alpha-1.2.1
 Update cicd pipeline
 Fix up folder structure
