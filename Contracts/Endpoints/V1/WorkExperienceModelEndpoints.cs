@@ -3,11 +3,11 @@ namespace Gay.TCazier.Resume.Contracts.Endpoints.V1;
 public static class WorkExperienceModelEndpoints
 {
     const string APIVersion = "v1";
-    const string BaseRoute = "workExperiences";
+    const string BaseRoute = "resume";
 
-    public const string Tag = "workExperiences";
+    public const string Tag = "workexperiences";
 
-    public const string EndpointPrefix = $"{APIVersion}/{BaseRoute}";
+    public const string EndpointPrefix = $"{BaseRoute}/{APIVersion}/{Tag}";
 
     public const string Post = EndpointPrefix;
 

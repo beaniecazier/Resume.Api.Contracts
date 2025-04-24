@@ -3,11 +3,11 @@ namespace Gay.TCazier.Resume.Contracts.Endpoints.V1;
 public static class ContactModelEndpoints
 {
     const string APIVersion = "v1";
-    const string BaseRoute = "contacts";
+    const string BaseRoute = "resume";
 
     public const string Tag = "contacts";
 
-    public const string EndpointPrefix = $"{APIVersion}/{BaseRoute}";
+    public const string EndpointPrefix = $"{BaseRoute}/{APIVersion}/{Tag}";
 
     public const string Post = EndpointPrefix;
 
